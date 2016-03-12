@@ -10,7 +10,7 @@ Welcome to the linux-software wiki!
 
 ## linux经典软件索引
 
-### 1. [网络应用](wiz://open_document?guid=070e3af7-bccf-4f54-a859-8669b2159f93&kbguid=&private_kbguid=b259acc0-fd68-4b42-95c2-76f8bfaef3ea)
+### 1. [网络应用](https://github.com/asin929/linux-software/wiki/Network-Application)
 + 网页浏览器
 + 文本界面的网页浏览器
 + 聊天软件
